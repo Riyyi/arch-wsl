@@ -36,7 +36,7 @@
                   description = "Monitor height in pixels.";
                 };
                 refresh = lib.mkOption {
-                  type = lib.types.int;
+                  type = lib.types.either lib.types.int lib.types.float;
                   default = 60;
                   description = "Refresh rate in Hz.";
                 };

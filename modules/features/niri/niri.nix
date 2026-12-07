@@ -1,7 +1,7 @@
 { inputs, self, ... }:
 let
   ghostty = "ghostty";
-  noctalia = "noctalia-shell";
+  noctalia = "noctalia";
   xwayland-satellite = "/usr/bin/xwayland-satellite";
 in
 {
@@ -123,10 +123,10 @@ in
             "Mod+Return".spawn-sh = "${ghostty}";
 
             # App launcher
-            "Mod+D".spawn-sh = "${noctalia} ipc call launcher toggle";
+            "Mod+D".spawn-sh = "${noctalia} msg panel-toggle launcher";
 
             # Lock screen
-            "Mod+C".spawn-sh = "${noctalia} ipc call lockScreen lock";
+            "Mod+C".spawn-sh = "${noctalia} msg session lock";
 
             ##--- Control ---##
 

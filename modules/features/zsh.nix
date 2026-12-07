@@ -242,7 +242,6 @@
             v = "nvim";
             nv = "nvim";
             vim = "nvim";
-            nvim-dev = "NVIM_APPNAME=nvim-dev nvim";
 
             # Git
             g = "git";

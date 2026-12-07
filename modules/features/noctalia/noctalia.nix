@@ -47,8 +47,7 @@
       ];
 
       home.packages = with pkgs; [
-        noctalia-qs
-        noctalia-shell
+        unstable.noctalia
       ];
 
       preferences.ghostty.theme = "noctalia";
