@@ -36,6 +36,11 @@
 		display: none;
 	}
 
+	/* Hide TreeStyleTab header (new sidebar-panel-header element) */
+	#sidebar-panel-header {
+		display: none !important;
+	}
+
 	/* Hide TreeStyleTab splitter */
 	#sidebar-splitter {
 		display: none;
